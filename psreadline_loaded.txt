@@ -1,0 +1,93 @@
+
+
+LogPipelineExecutionDetails : False
+Name                        : PSReadLine
+Path                        : C:\Program Files\WindowsPowe
+                              rShell\Modules\PSReadLine\2.
+                              0.0\PSReadLine.psm1
+ImplementingAssembly        : 
+Definition                  : function PSConsoleHostReadLi
+                              ne
+                              {
+                                  Microsoft.PowerShell.Cor
+                              e\Set-StrictMode -Off
+                                  [Microsoft.PowerShell.PS
+                              ConsoleReadLine]::ReadLine($
+                              host.Runspace, $ExecutionCon
+                              text)
+                              }
+                              
+Description                 : Great command line editing i
+                              n the PowerShell console hos
+                              t
+Guid                        : 5714753b-2afd-4492-a5fd-01d9
+                              e2cff8b5
+HelpInfoUri                 : https://aka.ms/powershell51-
+                              help
+ModuleBase                  : C:\Program Files\WindowsPowe
+                              rShell\Modules\PSReadLine\2.
+                              0.0
+PrivateData                 : 
+Tags                        : {}
+ProjectUri                  : 
+IconUri                     : 
+LicenseUri                  : 
+ReleaseNotes                : 
+RepositorySourceLocation    : 
+Version                     : 2.0.0
+ModuleType                  : Script
+Author                      : Microsoft Corporation
+AccessMode                  : ReadWrite
+ClrVersion                  : 4.0.0
+CompanyName                 : Microsoft Corporation
+Copyright                   : (c) Microsoft Corporation. A
+                              ll rights reserved.
+DotNetFrameworkVersion      : 4.6.1
+ExportedFunctions           : {[PSConsoleHostReadLine, PSC
+                              onsoleHostReadLine]}
+Prefix                      : 
+ExportedCmdlets             : {[Get-PSReadLineKeyHandler, 
+                              Get-PSReadLineKeyHandler], [
+                              Get-PSReadLineOption, Get-PS
+                              ReadLineOption], [Remove-PSR
+                              eadLineKeyHandler, Remove-PS
+                              ReadLineKeyHandler], [Set-PS
+                              ReadLineKeyHandler, Set-PSRe
+                              adLineKeyHandler]...}
+ExportedCommands            : {[Get-PSReadLineKeyHandler, 
+                              Get-PSReadLineKeyHandler], [
+                              Get-PSReadLineOption, Get-PS
+                              ReadLineOption], [Remove-PSR
+                              eadLineKeyHandler, Remove-PS
+                              ReadLineKeyHandler], [Set-PS
+                              ReadLineKeyHandler, Set-PSRe
+                              adLineKeyHandler]...}
+FileList                    : {}
+CompatiblePSEditions        : {}
+ModuleList                  : {}
+NestedModules               : {Microsoft.PowerShell.PSRead
+                              Line}
+PowerShellHostName          : 
+PowerShellHostVersion       : 
+PowerShellVersion           : 5.0
+ProcessorArchitecture       : None
+Scripts                     : {}
+RequiredAssemblies          : {}
+RequiredModules             : {}
+RootModule                  : PSReadLine.psm1
+ExportedVariables           : {}
+ExportedAliases             : {}
+ExportedWorkflows           : {}
+ExportedDscResources        : {}
+SessionState                : System.Management.Automation
+                              .SessionState
+OnRemove                    : 
+ExportedFormatFiles         : {C:\Program Files\WindowsPow
+                              erShell\Modules\PSReadLine\2
+                              .0.0\PSReadLine.format.ps1xm
+                              l}
+ExportedTypeFiles           : {}
+
+
+
+

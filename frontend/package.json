@@ -1,0 +1,15 @@
+{
+  "name": "adgen-frontend",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev:mp-weixin": "cross-env UNI_PLATFORM=mp-weixin uni-app" 
+  },
+  "dependencies": {
+    "vue": "^2.6.14",
+    "uni-app": "*"
+  },
+  "devDependencies": {
+    "cross-env": "^7.0.3"
+  }
+}

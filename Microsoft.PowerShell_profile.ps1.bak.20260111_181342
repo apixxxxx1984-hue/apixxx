@@ -1,0 +1,27 @@
+﻿# Auto-enable PSReadLine when no screen reader is detected
+# Uses SystemParametersInfo SPI_GETSCREENREADER (70) to detect presence of a screen reader.
+try {
+    if (-not [type]::GetType('Win32.NativeMethods')) {
+        Add-Type -Namespace Win32 -Name NativeMethods -MemberDefinition @"
+            using System;
+            using System.Runtime.InteropServices;
+            public static class NativeMethods {
+                [DllImport("user32.dll")]
+                public static extern bool SystemParametersInfo(int uiAction, int uiParam, ref bool pvParam, int fWinIni);
+            }
+"@ -ErrorAction Stop
+    }
+    $SPI_GETSCREENREADER = 70
+    $isScreenReader = $false
+    [Win32.NativeMethods]::SystemParametersInfo($SPI_GETSCREENREADER, 0, [ref]$isScreenReader, 0) | Out-Null
+} catch {
+    # If detection fails, keep $isScreenReader as $null so we default to enabling PSReadLine
+    $isScreenReader = $null
+}
+
+if ($isScreenReader -eq $true) {
+    # Screen reader detected; do not import PSReadLine for accessibility
+    Write-Verbose "Screen reader detected; PSReadLine will not be imported."
+} else {
+    Import-Module PSReadLine -ErrorAction SilentlyContinue
+}
